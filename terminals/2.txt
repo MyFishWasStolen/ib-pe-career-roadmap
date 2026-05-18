@@ -1,0 +1,6 @@
+---
+pid: 1808
+cwd: |
+  C:\Users\mathe
+---
+PS C:\Users\mathe>
